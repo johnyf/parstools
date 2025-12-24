@@ -1,0 +1,6 @@
+include README.md
+include doc.md
+include LICENSE
+include parstools/py.typed
+include tests/*_test.py
+include examples/*.py
